@@ -349,6 +349,7 @@ def list_jobs() -> List[JobOut]:
     rows = cur.fetchall()
     conn.close()
     jobs: List[JobOut] = []
+    
     for row in rows:
         # ``row`` may be a mapping (for SQLite) or a dict (for Postgres).
         # Convert SQLite row objects to a dict for uniform access.
